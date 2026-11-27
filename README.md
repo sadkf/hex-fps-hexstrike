@@ -1,4 +1,4 @@
-# 海克斯FPS（HEXSTRIKE · 海克斯反恐）— 免下载免登录 3D 网页版海克斯射击游戏
+# 海克斯FPS（HEXSTRIKE · 肉鸽like 3D 射击）— 免下载免登录网页版海克斯CS / Roguelike FPS
 
 [![Play Free Now](https://img.shields.io/badge/▶_立即免费直玩_海克斯FPS-dust2.wwccdd.site-dfbb7a?style=for-the-badge)](https://dust2.wwccdd.site/?src=github)
 [![Chinese Guide](https://img.shields.io/badge/海克斯FPS_中文专题与对比攻略-play.wwccdd.site/hex--fps.html-1e293b?style=for-the-badge)](https://play.wwccdd.site/hex-fps.html)
@@ -17,6 +17,7 @@
 
 - **海克斯FPS 网页版直玩（0 下载 / 0 登录）**：https://dust2.wwccdd.site/
 - **海克斯FPS 中文专题页 & 攻略对比**：https://play.wwccdd.site/hex-fps.html
+- **免费免下载 3D 肉鸽like / 肉鸽FPS 网页游戏合集**：https://play.wwccdd.site/roguelike-web-games.html
 - **WWCCDD ARCADE 全部 4 款免登录 3D 联机游戏大厅**：https://play.wwccdd.site/
 - **国际游戏平台镜像**：[CrazyGames 官方页面](https://www.crazygames.com/game/hexstrike) · [Newgrounds 官方页面](https://www.newgrounds.com/portal/view/1064638)
 - **技术架构专栏（知乎）**：https://zhuanlan.zhihu.com/p/2109656789205651734
